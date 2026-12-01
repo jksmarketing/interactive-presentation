@@ -1,3 +1,7 @@
+## V3.0.12 — Results thumbnails and background shading
+
+Results thumbnails now share the editor results renderer. Editor rankings are illustrative, not live scores. For TV competition and results slides, open Appearance → Results background → Background shading (%). Zero is the new default and preserves original artwork. The presentation theme has the same control in TV appearance, with a results preview toggle. Shading uses black for light text and white for dark text; it only affects TV results stages. Existing decks without a value default to zero.
+
 # JKS Interactive V3.0.6 — mobile and competition workflow
 
 See [V3.0.6-VERIFICATION.md](V3.0.6-VERIFICATION.md) for changes, tests and deployment checklist.
@@ -104,3 +108,6 @@ See [V3.0.10-RESULTS.md](V3.0.10-RESULTS.md) for verification and limitations.
 
 ## V3.0.11
 Presentation-native TV results with a reserved branding header. See V3.0.11-RESULTS-DESIGN.md.
+
+## V3.0.13 performance update
+See [V3.0.13-PERFORMANCE.md](V3.0.13-PERFORMANCE.md) for deployment, free-plan request budget and the included rehearsal load tester.
