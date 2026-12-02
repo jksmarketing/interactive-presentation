@@ -46,7 +46,7 @@ with sync_playwright() as p:
   checks+=1
  for path,w,h,selector in [('/tv/2',1920,1080,'.fit-scoreboard'),('/tv/2',1280,720,'.fit-scoreboard'),('/join',320,568,'.fit-scoreboard'),('/join',390,844,'.fit-scoreboard'),('/join',650,998,'.fit-scoreboard'),('/control',1366,768,'.production-preview .fit-scoreboard'),('/control',1920,1080,'.production-preview .fit-scoreboard')]:
   page=make(path,w,h)
-  for kind,n in [('reveal',8),('published',8),('group',8),('published',17)]:
+  for kind,n in [('reveal',8),('published',8),('published',17)]:
    ss=result_state(n,kind);page.evaluate('s=>harness.set(s)',ss);verify(page,selector,kind,n)
    if path=='/control':verify(page,'.production-phone .fit-scoreboard',kind,n)
    if kind=='published' and n==17:

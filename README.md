@@ -111,3 +111,6 @@ Presentation-native TV results with a reserved branding header. See V3.0.11-RESU
 
 ## V3.0.13 performance update
 See [V3.0.13-PERFORMANCE.md](V3.0.13-PERFORMANCE.md) for deployment, free-plan request budget and the included rehearsal load tester.
+
+## V3.0.14 final awards
+See [V3.0.14-AWARDS.md](V3.0.14-AWARDS.md) for privacy changes, final result formats, tie rules and verification.
