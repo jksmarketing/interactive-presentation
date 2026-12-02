@@ -114,3 +114,9 @@ See [V3.0.13-PERFORMANCE.md](V3.0.13-PERFORMANCE.md) for deployment, free-plan r
 
 ## V3.0.14 final awards
 See [V3.0.14-AWARDS.md](V3.0.14-AWARDS.md) for privacy changes, final result formats, tie rules and verification.
+
+
+## V3.0.15 award polish
+- Fixed podium/group-name shadow clipping by allowing safe text padding and visible overflow in award layouts.
+- Redesigned the Gold / Silver / Bronze screen with clearer tier cards and grouped name chips.
+- Kept the shared results engine so live reveal and results slide stay visually consistent.

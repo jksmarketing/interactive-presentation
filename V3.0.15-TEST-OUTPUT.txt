@@ -1,0 +1,1 @@
+58 Chromium award layout checks passed: TV, phone, controller and editor, no numerical ratings, bounds and logo safety.
