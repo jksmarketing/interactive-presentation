@@ -120,3 +120,12 @@ See [V3.0.14-AWARDS.md](V3.0.14-AWARDS.md) for privacy changes, final result for
 - Fixed podium/group-name shadow clipping by allowing safe text padding and visible overflow in award layouts.
 - Redesigned the Gold / Silver / Bronze screen with clearer tier cards and grouped name chips.
 - Kept the shared results engine so live reveal and results slide stay visually consistent.
+
+
+## V3.0.16 — Download presentation
+
+In the Editor toolbar, choose **Download presentation**, then **PDF** or **PowerPoint (.pptx)**. The Library's More actions menu offers the same option for the saved presentation. The Editor exports its current draft. Both formats contain all slides in their existing order as 1920×1080 images on 16:9 pages/slides. This is a static visual export, not an editable PowerPoint conversion. Interactive activities, countdowns, results and videos have static placeholders; the QR code points to the presentation being exported. Private votes and presenter notes are excluded. Export backup remains the editable JKS JSON export.
+
+Rendering and file generation happen locally in the browser; the PowerPoint library is bundled as a lazily loaded static asset. No Worker or Durable Object changes. Use Chrome or Edge; other browser engines and physical printing have not been verified.
+
+Verification: `npm test` and `python tests/export-dom.py` (Chromium, Python Playwright, Pillow, OpenCV, python-pptx and Poppler). The export test validates all ten slide types, both real file formats, page count, dimensions and QR decoding.
