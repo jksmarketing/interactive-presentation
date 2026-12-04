@@ -129,3 +129,6 @@ In the Editor toolbar, choose **Download presentation**, then **PDF** or **Power
 Rendering and file generation happen locally in the browser; the PowerPoint library is bundled as a lazily loaded static asset. No Worker or Durable Object changes. Use Chrome or Edge; other browser engines and physical printing have not been verified.
 
 Verification: `npm test` and `python tests/export-dom.py` (Chromium, Python Playwright, Pillow, OpenCV, python-pptx and Poppler). The export test validates all ten slide types, both real file formats, page count, dimensions and QR decoding.
+
+## V3.0.17 Legacy TV player
+For older smart TV browsers, use `/legacy-tv.html?screen=1` or `/legacy-tv.html?screen=2`; append `&p=YOUR-PRESENTATION-ID` for a separate room. Only the three new files in `public` are necessary. No backend or configuration changes. Uses ES5 classic scripts, fixed-resolution scaled layout, XMLHttpRequest, WebSocket with 5-second fallback polling, 30-second presence checks, and the same public state API. Standard slides, QR, countdowns, voting prompts, published ranking/podium/medals and blackout supported. Simplified results, activity layouts, transitions and video; custom fonts depend on browser support. Physical LG and TLS compatibility not verified. Use a laptop and HDMI if legacy browser cannot establish HTTPS.
